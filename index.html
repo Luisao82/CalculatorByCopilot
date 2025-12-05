@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculadora Moderna</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <div class="calculator">
+            <div class="display-container">
+                <input 
+                    type="text" 
+                    id="display" 
+                    class="display" 
+                    readonly 
+                    placeholder="0"
+                    aria-label="Pantalla de la calculadora"
+                >
+                <div class="history" id="history" aria-label="Historial de operaciones"></div>
+            </div>
+
+            <div class="buttons-grid">
+                <!-- Fila 1: Funciones especiales -->
+                <button class="btn btn-function" data-action="clear">C</button>
+                <button class="btn btn-function" data-action="delete">DEL</button>
+                <button class="btn btn-function" data-action="toggle-sign">+/-</button>
+                <button class="btn btn-operator" data-operator="/">÷</button>
+
+                <!-- Fila 2 -->
+                <button class="btn btn-number" data-number="7">7</button>
+                <button class="btn btn-number" data-number="8">8</button>
+                <button class="btn btn-number" data-number="9">9</button>
+                <button class="btn btn-operator" data-operator="*">×</button>
+
+                <!-- Fila 3 -->
+                <button class="btn btn-number" data-number="4">4</button>
+                <button class="btn btn-number" data-number="5">5</button>
+                <button class="btn btn-number" data-number="6">6</button>
+                <button class="btn btn-operator" data-operator="-">−</button>
+
+                <!-- Fila 4 -->
+                <button class="btn btn-number" data-number="1">1</button>
+                <button class="btn btn-number" data-number="2">2</button>
+                <button class="btn btn-number" data-number="3">3</button>
+                <button class="btn btn-operator" data-operator="+">+</button>
+
+                <!-- Fila 5 -->
+                <button class="btn btn-number btn-zero" data-number="0">0</button>
+                <button class="btn btn-number" data-number=".">.</button>
+                <button class="btn btn-equals" data-action="equals">=</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Scripts modulares -->
+    <script src="js/Calculator.js"></script>
+    <script src="js/Display.js"></script>
+    <script src="js/ButtonHandler.js"></script>
+    <script src="js/App.js"></script>
+</body>
+</html>
